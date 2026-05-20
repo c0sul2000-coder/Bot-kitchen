@@ -9,8 +9,8 @@ import telebot
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 
 # ─── НАСТРОЙКИ (берутся из переменных окружения Railway) ──────────────────────
-BOT_TOKEN        = os.environ["BOT_TOKEN"]                        # обязательно
-MANAGER_CHAT_ID  = os.environ.get("MANAGER_CHAT_ID", "")         # необязательно
+BOT_TOKEN        = os.environ["8763681922:AAFR_L2AnOnXjlj_SIIloSxuCh2py3BZIl8"]                        # обязательно
+MANAGER_CHAT_ID  = os.environ.get("1378269466", "")         # необязательно
 # ──────────────────────────────────────────────────────────────────────────────
 
 bot = telebot.TeleBot(BOT_TOKEN)
